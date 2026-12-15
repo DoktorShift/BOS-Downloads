@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOS for Android · Record drone sightings</title>
+  <meta name="description" content="Document drone sightings in Hesse, Germany. Save the time, location and photos on your phone. Export a PDF with the flight path when available.">
+  <meta name="theme-color" content="#07111d">
+  <link rel="canonical" href="https://doktorshift.github.io/BOS-Downloads/">
+  <link rel="alternate" hreflang="en" href="https://doktorshift.github.io/BOS-Downloads/">
+  <link rel="alternate" hreflang="de" href="https://doktorshift.github.io/BOS-Downloads/de/">
+  <link rel="alternate" hreflang="x-default" href="https://doktorshift.github.io/BOS-Downloads/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BOS for Android · Record drone sightings">
+  <meta property="og:description" content="Document drone sightings in Hesse, Germany. Save the time, location and photos on your phone. Export a PDF with the flight path when available.">
+  <meta property="og:image" content="https://doktorshift.github.io/BOS-Downloads/assets/icon.png">
+  <meta property="og:url" content="https://doktorshift.github.io/BOS-Downloads/">
+  <link rel="icon" href="./assets/icon.png">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="./assets/icon.png" width="48" height="48" alt="">BOS</div>
+    <nav aria-label="Language">
+      <a lang="en" hreflang="en" href="./" aria-current="page">English</a>
+      <a lang="de" hreflang="de" href="./de/" aria-current="false">Deutsch</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <div class="region">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hesse, Germany
+      </div>
+      <h1>Saw a drone?<br><span>Log the sighting.</span></h1>
+      <p class="lead">Save the time, location and photos on your phone. BOS turns your notes into a PDF report and adds the flight path when available.</p>
+      <div class="meta">Android 11+ <i>·</i> No account needed <i>·</i> English &amp; Deutsch</div>
+      <div class="buttons">
+        <a class="download" href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-0.7.0-debug.apk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Download APK
+        </a>
+        <a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-Sample-Report-0.7.0.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>
+          Sample PDF
+        </a>
+      </div>
+      <p class="preview">Preview 0.7.0 &nbsp;·&nbsp; 65 MB &nbsp;·&nbsp; Debug-signed</p>
+      <div class="help">
+        <details>
+          <summary>Installation and updates</summary>
+          <p>Open the APK on your Android phone and follow the installation prompts. One APK covers all regions and both languages. Leave BOS installed when updating.</p>
+          <p>This preview is for testing. A future signing key may require a fresh installation. Export important reports outside the app before uninstalling. A PDF cannot restore your notes.</p>
+          <p><a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/SHA256SUMS-0.7.0.txt">Download SHA-256 checksums</a></p>
+        </details>
+        <details>
+          <summary>Try a flight without scanning</summary>
+          <p>Open <b>Live → Open demo</b>. Select a simulated aircraft over Frankfurt and tap <b>Flight history</b> to replay its route. The demo and sample report use fictional data.</p>
+        </details>
+        <details>
+          <summary>Reception and privacy</summary>
+          <p>You can write a note offline without a signal. Remote ID reception depends on the phone and aircraft. Live reception still needs testing on physical phones. A zone overlap alone does not establish a violation.</p>
+          <p>Notes and photos stay on your phone. Online maps and zone checks send the selected area to the provider. Review PDFs before sharing them.</p>
+        </details>
+      </div>
+    </div>
+    <section aria-label="Preview with fictional data">
+      <div class="radar" aria-hidden="true"></div>
+      <div class="switch" role="group" aria-label="App screenshots">
+        <input type="radio" name="screen" id="map" checked>
+        <label for="map">Demo map</label>
+        <input type="radio" name="screen" id="report">
+        <label for="report">PDF report</label>
+        <div class="phone">
+          <img width="720" height="1560" src="./assets/map-en.png" alt="Two simulated aircraft over Frankfurt in BOS">
+          <img width="720" height="1560" src="./assets/report-en.png" alt="PDF preview with a map of the recorded flight">
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div>Independent project &nbsp;·&nbsp; <a href="https://github.com/DoktorShift/BOS-Downloads/releases/tag/v0.7.0">All downloads on GitHub</a></div>
+    <div>Maps © GeoBasis-DE / BKG (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Colors adjusted</div>
+  </footer>
+</body>
+</html>

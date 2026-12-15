@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOS für Android · Drohnensichtungen dokumentieren</title>
+  <meta name="description" content="Dokumentiere Drohnensichtungen in Hessen. Speichere Zeit, Ort und Fotos auf deinem Smartphone. Exportiere einen PDF-Bericht mit der Flugroute, wenn sie vorliegt.">
+  <meta name="theme-color" content="#07111d">
+  <link rel="canonical" href="https://doktorshift.github.io/BOS-Downloads/de/">
+  <link rel="alternate" hreflang="en" href="https://doktorshift.github.io/BOS-Downloads/">
+  <link rel="alternate" hreflang="de" href="https://doktorshift.github.io/BOS-Downloads/de/">
+  <link rel="alternate" hreflang="x-default" href="https://doktorshift.github.io/BOS-Downloads/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BOS für Android · Drohnensichtungen dokumentieren">
+  <meta property="og:description" content="Dokumentiere Drohnensichtungen in Hessen. Speichere Zeit, Ort und Fotos auf deinem Smartphone. Exportiere einen PDF-Bericht mit der Flugroute, wenn sie vorliegt.">
+  <meta property="og:image" content="https://doktorshift.github.io/BOS-Downloads/assets/icon.png">
+  <meta property="og:url" content="https://doktorshift.github.io/BOS-Downloads/de/">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="../assets/icon.png" width="48" height="48" alt="">BOS</div>
+    <nav aria-label="Sprache">
+      <a lang="en" hreflang="en" href="../" aria-current="false">English</a>
+      <a lang="de" hreflang="de" href="../de/" aria-current="page">Deutsch</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <div class="region">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hessen, Deutschland
+      </div>
+      <h1>Drohne gesichtet?<br><span>Halte es fest.</span></h1>
+      <p class="lead">Speichere Zeit, Ort und Fotos auf deinem Smartphone. BOS erstellt aus deinen Notizen einen PDF-Bericht und ergänzt die Flugroute, wenn sie vorliegt.</p>
+      <div class="meta">Android 11+ <i>·</i> Ohne Konto <i>·</i> English &amp; Deutsch</div>
+      <div class="buttons">
+        <a class="download" href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-0.7.0-debug.apk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          APK herunterladen
+        </a>
+        <a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-Beispielbericht-0.7.0.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>
+          Beispiel-PDF
+        </a>
+      </div>
+      <p class="preview">Testversion 0.7.0 &nbsp;·&nbsp; 65 MB &nbsp;·&nbsp; Debug-signiert</p>
+      <div class="help">
+        <details>
+          <summary>Installation und Updates</summary>
+          <p>Öffne die APK auf deinem Android-Smartphone und folge den Installationshinweisen. Eine APK enthält alle Regionen und beide Sprachen. Lass BOS beim Update installiert.</p>
+          <p>Diese Version ist zum Testen gedacht. Ein Schlüsselwechsel kann später eine Neuinstallation erfordern. Sichere wichtige Berichte vorher außerhalb der App. Aus PDFs lassen sich Notizen nicht wiederherstellen.</p>
+          <p><a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/SHA256SUMS-0.7.0.txt">SHA-256-Prüfsummen herunterladen</a></p>
+        </details>
+        <details>
+          <summary>Einen Demoflug ansehen</summary>
+          <p>Wähle <b>Lage → Demo öffnen</b>. Tippe auf ein simuliertes Fluggerät über Frankfurt und dann auf <b>Flugverlauf</b>, um die Route abzuspielen. Demo und Beispielbericht verwenden fiktive Daten.</p>
+        </details>
+        <details>
+          <summary>Empfang und Datenschutz</summary>
+          <p>Du kannst auch offline und ohne Signal eine Notiz anlegen. Der Remote-ID-Empfang hängt von Smartphone und Fluggerät ab. Tests auf echten Smartphones stehen noch aus. Eine Überschneidung mit einer Geozone allein belegt keinen Verstoß.</p>
+          <p>Notizen und Fotos bleiben auf deinem Smartphone. Onlinekarten und Zonenabfragen senden den Kartenausschnitt an den jeweiligen Anbieter. Prüfe PDFs vor dem Teilen.</p>
+        </details>
+      </div>
+    </div>
+    <section aria-label="Vorschau mit fiktiven Daten">
+      <div class="radar" aria-hidden="true"></div>
+      <div class="switch" role="group" aria-label="App-Ansichten">
+        <input type="radio" name="screen" id="map" checked>
+        <label for="map">Demokarte</label>
+        <input type="radio" name="screen" id="report">
+        <label for="report">PDF-Bericht</label>
+        <div class="phone">
+          <img width="720" height="1560" src="../assets/map-de.png" alt="Zwei simulierte Fluggeräte über Frankfurt in BOS">
+          <img width="720" height="1560" src="../assets/report-de.png" alt="PDF-Vorschau mit Karte des aufgezeichneten Fluges">
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div>Unabhängiges Projekt &nbsp;·&nbsp; <a href="https://github.com/DoktorShift/BOS-Downloads/releases/tag/v0.7.0">Alle Downloads auf GitHub</a></div>
+    <div>Karten © GeoBasis-DE / BKG (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Farben angepasst</div>
+  </footer>
+</body>
+</html>
