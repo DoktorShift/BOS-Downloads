@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://doktorshift.github.io/BOS-Downloads/assets/icon.png">
   <meta property="og:url" content="https://doktorshift.github.io/BOS-Downloads/de/">
   <link rel="icon" href="../assets/icon.png">
-  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../site.css?v=0.8.0">
 </head>
 <body>
   <header>
@@ -33,29 +33,30 @@
         Hessen, Deutschland
       </div>
       <h1>Drohne gesichtet?<br><span>Halte es fest.</span></h1>
-      <p class="lead">Speichere Zeit, Ort und Fotos auf deinem Smartphone. BOS erstellt aus deinen Notizen einen PDF-Bericht und ergänzt die Flugroute, wenn sie vorliegt.</p>
+      <p class="lead">Schreib auf, was du gesehen hast. Ergänze bei Bedarf Ort und Fotos. BOS erstellt daraus einen PDF-Bericht mit der Flugroute, wenn sie vorliegt.</p>
       <div class="meta">Android 11+ <i>·</i> Ohne Konto <i>·</i> English &amp; Deutsch</div>
       <div class="buttons">
-        <a class="download" href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-0.7.0-debug.apk">
+        <a class="download" href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.8.0/BOS-0.8.0-debug.apk">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           APK herunterladen
         </a>
-        <a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-Beispielbericht-0.7.0.pdf">
+        <a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.8.0/BOS-Beispielbericht-0.8.0.pdf">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>
           Beispiel-PDF
         </a>
       </div>
-      <p class="preview">Testversion 0.7.0 &nbsp;·&nbsp; 65 MB &nbsp;·&nbsp; Debug-signiert</p>
+      <p class="preview">Testversion 0.8.0 &nbsp;·&nbsp; 156 MB &nbsp;·&nbsp; Debug-signiert</p>
       <div class="help">
         <details>
           <summary>Installation und Updates</summary>
-          <p>Öffne die APK auf deinem Android-Smartphone und folge den Installationshinweisen. Eine APK enthält alle Regionen und beide Sprachen. Lass BOS beim Update installiert.</p>
-          <p>Diese Version ist zum Testen gedacht. Ein Schlüsselwechsel kann später eine Neuinstallation erfordern. Sichere wichtige Berichte vorher außerhalb der App. Aus PDFs lassen sich Notizen nicht wiederherstellen.</p>
-          <p><a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/SHA256SUMS-0.7.0.txt">SHA-256-Prüfsummen herunterladen</a></p>
+          <p>Öffne die APK auf deinem Android-Gerät und folge den Installationshinweisen. Lass BOS beim Update installiert. Unter <b>Mehr → Über BOS</b> kannst du die Version prüfen.</p>
+          <p>Die Testversion hat dieselbe Debug-Signatur wie 0.7.0. Der Erhalt deiner Notizen beim Update ist noch ungeprüft. Sichere wichtige Berichte vorher außerhalb der App. Aus PDFs lassen sich Notizen nicht wiederherstellen.</p>
+          <p><a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.8.0/SHA256SUMS-0.8.0.txt">SHA-256-Prüfsummen herunterladen</a></p>
         </details>
         <details>
-          <summary>Einen Demoflug ansehen</summary>
-          <p>Wähle <b>Lage → Demo öffnen</b>. Tippe auf ein simuliertes Fluggerät über Frankfurt und dann auf <b>Flugverlauf</b>, um die Route abzuspielen. Demo und Beispielbericht verwenden fiktive Daten.</p>
+          <summary>Die neue Karte ausprobieren</summary>
+          <p>Öffne <b>Lage → Demo öffnen</b>. Tippe auf das ausgewählte Fluggerät und dann auf <b>Flugverlauf</b>. Der Flug über Frankfurt und der Beispielbericht verwenden fiktive Daten.</p>
+          <p>Acht Stadtzentren sind offline verfügbar. Außerhalb der Demo kannst du mit Onlinefreigabe <b>Drohnenzonen</b> einblenden. Schulsymbole dienen der Orientierung. Den Status für einen konkreten Ort findest du unter <b>Mehr → Geozonen</b>.</p>
         </details>
         <details>
           <summary>Empfang und Datenschutz</summary>
@@ -67,20 +68,24 @@
     <section aria-label="Vorschau mit fiktiven Daten">
       <div class="radar" aria-hidden="true"></div>
       <div class="switch" role="group" aria-label="App-Ansichten">
+        <input type="radio" name="screen" id="home">
+        <label for="home">Start</label>
         <input type="radio" name="screen" id="map" checked>
         <label for="map">Demokarte</label>
         <input type="radio" name="screen" id="report">
-        <label for="report">PDF-Bericht</label>
+        <label for="report">Bericht</label>
         <div class="phone">
-          <img width="720" height="1560" src="../assets/map-de.png" alt="Zwei simulierte Fluggeräte über Frankfurt in BOS">
-          <img width="720" height="1560" src="../assets/report-de.png" alt="PDF-Vorschau mit Karte des aufgezeichneten Fluges">
+          <img width="720" height="1560" src="../assets/home-de.png?v=0.8.0" alt="Startseite mit Scan und manueller Notiz">
+          <img width="720" height="1560" src="../assets/map-de.png?v=0.8.0" alt="Zwei simulierte Fluggeräte über Frankfurt">
+          <img width="720" height="1560" src="../assets/report-de.png?v=0.8.0" alt="PDF-Vorschau mit Flugroute">
         </div>
       </div>
     </section>
   </main>
   <footer>
-    <div>Unabhängiges Projekt &nbsp;·&nbsp; <a href="https://github.com/DoktorShift/BOS-Downloads/releases/tag/v0.7.0">Alle Downloads auf GitHub</a></div>
-    <div>Karten © GeoBasis-DE / BKG (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Farben angepasst</div>
+    <div>Unabhängiges Projekt &nbsp;·&nbsp; <a href="https://github.com/DoktorShift/BOS-Downloads/releases/tag/v0.8.0">Alle Downloads auf GitHub</a></div>
+    <div>Straßenkarte © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · OpenMapTiles · OpenFreeMap</div>
+    <div>Berichtskarte © GeoBasis-DE / BKG (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Farben angepasst</div>
   </footer>
 </body>
 </html>

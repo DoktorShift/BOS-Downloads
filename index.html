@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://doktorshift.github.io/BOS-Downloads/assets/icon.png">
   <meta property="og:url" content="https://doktorshift.github.io/BOS-Downloads/">
   <link rel="icon" href="./assets/icon.png">
-  <link rel="stylesheet" href="./site.css">
+  <link rel="stylesheet" href="./site.css?v=0.8.0">
 </head>
 <body>
   <header>
@@ -33,29 +33,30 @@
         Hesse, Germany
       </div>
       <h1>Saw a drone?<br><span>Log the sighting.</span></h1>
-      <p class="lead">Save the time, location and photos on your phone. BOS turns your notes into a PDF report and adds the flight path when available.</p>
+      <p class="lead">Write down what you saw. Add a location and photos if you like. BOS turns your notes into a PDF report with the flight path when available.</p>
       <div class="meta">Android 11+ <i>·</i> No account needed <i>·</i> English &amp; Deutsch</div>
       <div class="buttons">
-        <a class="download" href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-0.7.0-debug.apk">
+        <a class="download" href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.8.0/BOS-0.8.0-debug.apk">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download APK
         </a>
-        <a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/BOS-Sample-Report-0.7.0.pdf">
+        <a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.8.0/BOS-Sample-Report-0.8.0.pdf">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>
           Sample PDF
         </a>
       </div>
-      <p class="preview">Preview 0.7.0 &nbsp;·&nbsp; 65 MB &nbsp;·&nbsp; Debug-signed</p>
+      <p class="preview">Preview 0.8.0 &nbsp;·&nbsp; 156 MB &nbsp;·&nbsp; Debug-signed</p>
       <div class="help">
         <details>
           <summary>Installation and updates</summary>
-          <p>Open the APK on your Android phone and follow the installation prompts. One APK covers all regions and both languages. Leave BOS installed when updating.</p>
-          <p>This preview is for testing. A future signing key may require a fresh installation. Export important reports outside the app before uninstalling. A PDF cannot restore your notes.</p>
-          <p><a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.7.0/SHA256SUMS-0.7.0.txt">Download SHA-256 checksums</a></p>
+          <p>Open the APK on your Android phone and follow the installation prompts. Leave BOS installed when updating. Check the version under <b>More → About BOS</b>.</p>
+          <p>This preview uses the same debug signature as 0.7.0. Retention of notes during an upgrade is unverified. Save important reports outside the app first. PDFs cannot restore your notes.</p>
+          <p><a href="https://github.com/DoktorShift/BOS-Downloads/releases/download/v0.8.0/SHA256SUMS-0.8.0.txt">Download SHA-256 checksums</a></p>
         </details>
         <details>
-          <summary>Try a flight without scanning</summary>
-          <p>Open <b>Live → Open demo</b>. Select a simulated aircraft over Frankfurt and tap <b>Flight history</b> to replay its route. The demo and sample report use fictional data.</p>
+          <summary>Try the new map</summary>
+          <p>Choose <b>Live → Open demo</b>. Tap the selected aircraft, then <b>Flight history</b>. The flight over Frankfurt and the sample report use fictional data.</p>
+          <p>Eight city centers work offline. Outside the demo, enable online access to display <b>Drone zones</b>. School markers are landmarks. Check a specific location under <b>More → Geo zones</b>.</p>
         </details>
         <details>
           <summary>Reception and privacy</summary>
@@ -67,20 +68,24 @@
     <section aria-label="Preview with fictional data">
       <div class="radar" aria-hidden="true"></div>
       <div class="switch" role="group" aria-label="App screenshots">
+        <input type="radio" name="screen" id="home">
+        <label for="home">Home</label>
         <input type="radio" name="screen" id="map" checked>
         <label for="map">Demo map</label>
         <input type="radio" name="screen" id="report">
-        <label for="report">PDF report</label>
+        <label for="report">Report</label>
         <div class="phone">
-          <img width="720" height="1560" src="./assets/map-en.png" alt="Two simulated aircraft over Frankfurt in BOS">
-          <img width="720" height="1560" src="./assets/report-en.png" alt="PDF preview with a map of the recorded flight">
+          <img width="720" height="1560" src="./assets/home-en.png?v=0.8.0" alt="Start a scan or record a sighting">
+          <img width="720" height="1560" src="./assets/map-en.png?v=0.8.0" alt="Two simulated aircraft over Frankfurt">
+          <img width="720" height="1560" src="./assets/report-en.png?v=0.8.0" alt="PDF preview with the flight path">
         </div>
       </div>
     </section>
   </main>
   <footer>
-    <div>Independent project &nbsp;·&nbsp; <a href="https://github.com/DoktorShift/BOS-Downloads/releases/tag/v0.7.0">All downloads on GitHub</a></div>
-    <div>Maps © GeoBasis-DE / BKG (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Colors adjusted</div>
+    <div>Independent project &nbsp;·&nbsp; <a href="https://github.com/DoktorShift/BOS-Downloads/releases/tag/v0.8.0">All downloads on GitHub</a></div>
+    <div>Street map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · OpenMapTiles · OpenFreeMap</div>
+    <div>Report map © GeoBasis-DE / BKG (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Colors adjusted</div>
   </footer>
 </body>
 </html>
